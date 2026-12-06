@@ -1,0 +1,44 @@
+# Illustrative risk-monitoring thresholds, not investment or regulatory advice.
+version: "atlas-risk-v1"
+cooldown_seconds: 86400
+rules:
+  - rule_id: MAX-DRAWDOWN
+    metric: maximum_drawdown
+    threshold: "0.20"
+    direction: max
+    severity: HIGH
+  - rule_id: MAX-PORTFOLIO-VOL
+    metric: annualized_volatility
+    threshold: "0.30"
+    direction: max
+    severity: WARNING
+  - rule_id: MAX-INSTRUMENT-EXPOSURE
+    metric: single_instrument_exposure
+    threshold: "0.25"
+    direction: max
+    severity: HIGH
+  - rule_id: MAX-EQUITY-EXPOSURE
+    metric: equity_exposure
+    threshold: "0.70"
+    direction: max
+    severity: WARNING
+  - rule_id: MIN-CASH-EXPOSURE
+    metric: cash_exposure
+    threshold: "0.05"
+    direction: min
+    severity: WARNING
+  - rule_id: MAX-VAR-95
+    metric: historical_var_95
+    threshold: "0.05"
+    direction: max
+    severity: HIGH
+  - rule_id: MAX-TURNOVER
+    metric: turnover
+    threshold: "1.00"
+    direction: max
+    severity: WARNING
+  - rule_id: MAX-ALLOCATION-DRIFT
+    metric: allocation_drift
+    threshold: "0.10"
+    direction: max
+    severity: INFO

@@ -1,0 +1,399 @@
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148304","message":"NAV must be positive","observed_at":null,"row_number":269,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148303","message":"NAV must be positive","observed_at":null,"row_number":270,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147956","message":"NAV must be positive","observed_at":null,"row_number":271,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147955","message":"NAV must be positive","observed_at":null,"row_number":272,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147957","message":"NAV must be positive","observed_at":null,"row_number":273,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147954","message":"NAV must be positive","observed_at":null,"row_number":274,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147959","message":"NAV must be positive","observed_at":null,"row_number":275,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147958","message":"NAV must be positive","observed_at":null,"row_number":276,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147961","message":"NAV must be positive","observed_at":null,"row_number":277,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148305","message":"NAV must be positive","observed_at":null,"row_number":278,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147960","message":"NAV must be positive","observed_at":null,"row_number":279,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148306","message":"NAV must be positive","observed_at":null,"row_number":280,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148262","message":"NAV must be positive","observed_at":null,"row_number":306,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148264","message":"NAV must be positive","observed_at":null,"row_number":307,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148263","message":"NAV must be positive","observed_at":null,"row_number":308,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148260","message":"NAV must be positive","observed_at":null,"row_number":309,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148261","message":"NAV must be positive","observed_at":null,"row_number":322,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148258","message":"NAV must be positive","observed_at":null,"row_number":323,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148259","message":"NAV must be positive","observed_at":null,"row_number":324,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148239","message":"NAV must be positive","observed_at":null,"row_number":337,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148241","message":"NAV must be positive","observed_at":null,"row_number":338,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148242","message":"NAV must be positive","observed_at":null,"row_number":339,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148238","message":"NAV must be positive","observed_at":null,"row_number":340,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148240","message":"NAV must be positive","observed_at":null,"row_number":341,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148245","message":"NAV must be positive","observed_at":null,"row_number":342,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148234","message":"NAV must be positive","observed_at":null,"row_number":343,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148236","message":"NAV must be positive","observed_at":null,"row_number":344,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148237","message":"NAV must be positive","observed_at":null,"row_number":345,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148235","message":"NAV must be positive","observed_at":null,"row_number":346,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148244","message":"NAV must be positive","observed_at":null,"row_number":347,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148243","message":"NAV must be positive","observed_at":null,"row_number":348,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148432","message":"NAV must be positive","observed_at":null,"row_number":349,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148427","message":"NAV must be positive","observed_at":null,"row_number":350,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148429","message":"NAV must be positive","observed_at":null,"row_number":351,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148430","message":"NAV must be positive","observed_at":null,"row_number":352,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148431","message":"NAV must be positive","observed_at":null,"row_number":353,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148428","message":"NAV must be positive","observed_at":null,"row_number":354,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148420","message":"NAV must be positive","observed_at":null,"row_number":355,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148426","message":"NAV must be positive","observed_at":null,"row_number":356,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148425","message":"NAV must be positive","observed_at":null,"row_number":357,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148424","message":"NAV must be positive","observed_at":null,"row_number":358,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148423","message":"NAV must be positive","observed_at":null,"row_number":359,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148422","message":"NAV must be positive","observed_at":null,"row_number":360,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147659","message":"NAV must be positive","observed_at":null,"row_number":361,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147656","message":"NAV must be positive","observed_at":null,"row_number":362,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147651","message":"NAV must be positive","observed_at":null,"row_number":363,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147660","message":"NAV must be positive","observed_at":null,"row_number":364,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147653","message":"NAV must be positive","observed_at":null,"row_number":365,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147655","message":"NAV must be positive","observed_at":null,"row_number":366,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147657","message":"NAV must be positive","observed_at":null,"row_number":367,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147654","message":"NAV must be positive","observed_at":null,"row_number":368,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147650","message":"NAV must be positive","observed_at":null,"row_number":369,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147658","message":"NAV must be positive","observed_at":null,"row_number":370,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147652","message":"NAV must be positive","observed_at":null,"row_number":371,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147649","message":"NAV must be positive","observed_at":null,"row_number":372,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148308","message":"NAV must be positive","observed_at":null,"row_number":393,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148307","message":"NAV must be positive","observed_at":null,"row_number":394,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147982","message":"NAV must be positive","observed_at":null,"row_number":395,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147984","message":"NAV must be positive","observed_at":null,"row_number":396,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147983","message":"NAV must be positive","observed_at":null,"row_number":397,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147981","message":"NAV must be positive","observed_at":null,"row_number":398,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147985","message":"NAV must be positive","observed_at":null,"row_number":399,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147988","message":"NAV must be positive","observed_at":null,"row_number":400,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147987","message":"NAV must be positive","observed_at":null,"row_number":401,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148309","message":"NAV must be positive","observed_at":null,"row_number":402,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147986","message":"NAV must be positive","observed_at":null,"row_number":404,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148310","message":"NAV must be positive","observed_at":null,"row_number":405,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:108694","message":"NAV must be positive","observed_at":null,"row_number":573,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:119368","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":595,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:119369","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":596,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:119370","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":597,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:111971","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":598,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:109254","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":599,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:109255","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":600,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154011","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":604,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154010","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":605,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:102441","message":"NAV must be positive","observed_at":null,"row_number":645,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:120248","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":714,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:120249","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":715,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:151930","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":716,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:151932","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":717,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:101184","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":718,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:101185","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":719,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:151928","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":720,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:151927","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":721,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:145834","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":725,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:145946","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":726,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147442","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":727,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147441","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":728,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147443","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":729,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147444","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":730,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:146218","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":731,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:146226","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":732,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:146223","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":733,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:146228","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":734,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:146229","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":735,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:146227","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":736,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:146230","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":737,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:146220","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":738,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:146222","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":739,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:146224","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":740,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:143263","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":808,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:143269","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":809,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:143262","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":810,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:143265","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":811,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:143264","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":812,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:143260","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":813,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:143261","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":814,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:143266","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":815,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:103736","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":834,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:103734","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":835,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:103735","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":836,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:141065","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":837,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:141066","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":838,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:141067","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":839,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:152299","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":840,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:152298","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":841,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:152301","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":842,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:152300","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":843,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147993","message":"NAV must be positive","observed_at":null,"row_number":951,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147989","message":"NAV must be positive","observed_at":null,"row_number":952,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147991","message":"NAV must be positive","observed_at":null,"row_number":953,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147994","message":"NAV must be positive","observed_at":null,"row_number":954,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147990","message":"NAV must be positive","observed_at":null,"row_number":955,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147992","message":"NAV must be positive","observed_at":null,"row_number":956,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147995","message":"NAV must be positive","observed_at":null,"row_number":957,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147997","message":"NAV must be positive","observed_at":null,"row_number":958,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147999","message":"NAV must be positive","observed_at":null,"row_number":959,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148000","message":"NAV must be positive","observed_at":null,"row_number":960,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147996","message":"NAV must be positive","observed_at":null,"row_number":961,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147998","message":"NAV must be positive","observed_at":null,"row_number":962,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147965","message":"NAV must be positive","observed_at":null,"row_number":969,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147963","message":"NAV must be positive","observed_at":null,"row_number":970,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147964","message":"NAV must be positive","observed_at":null,"row_number":971,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147962","message":"NAV must be positive","observed_at":null,"row_number":972,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147967","message":"NAV must be positive","observed_at":null,"row_number":973,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147969","message":"NAV must be positive","observed_at":null,"row_number":974,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147966","message":"NAV must be positive","observed_at":null,"row_number":975,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147968","message":"NAV must be positive","observed_at":null,"row_number":976,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148248","message":"NAV must be positive","observed_at":null,"row_number":994,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148249","message":"NAV must be positive","observed_at":null,"row_number":995,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148257","message":"NAV must be positive","observed_at":null,"row_number":996,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148256","message":"NAV must be positive","observed_at":null,"row_number":997,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148250","message":"NAV must be positive","observed_at":null,"row_number":998,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148255","message":"NAV must be positive","observed_at":null,"row_number":999,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148247","message":"NAV must be positive","observed_at":null,"row_number":1000,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148254","message":"NAV must be positive","observed_at":null,"row_number":1001,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148252","message":"NAV must be positive","observed_at":null,"row_number":1002,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148251","message":"NAV must be positive","observed_at":null,"row_number":1003,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148246","message":"NAV must be positive","observed_at":null,"row_number":1004,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148253","message":"NAV must be positive","observed_at":null,"row_number":1005,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148439","message":"NAV must be positive","observed_at":null,"row_number":1006,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148442","message":"NAV must be positive","observed_at":null,"row_number":1007,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148443","message":"NAV must be positive","observed_at":null,"row_number":1008,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148441","message":"NAV must be positive","observed_at":null,"row_number":1009,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148440","message":"NAV must be positive","observed_at":null,"row_number":1010,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148438","message":"NAV must be positive","observed_at":null,"row_number":1011,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148421","message":"NAV must be positive","observed_at":null,"row_number":1012,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148434","message":"NAV must be positive","observed_at":null,"row_number":1013,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148433","message":"NAV must be positive","observed_at":null,"row_number":1014,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148437","message":"NAV must be positive","observed_at":null,"row_number":1015,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148435","message":"NAV must be positive","observed_at":null,"row_number":1016,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148436","message":"NAV must be positive","observed_at":null,"row_number":1017,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:101359","message":"NAV must be positive","observed_at":null,"row_number":1073,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:101358","message":"NAV must be positive","observed_at":null,"row_number":1074,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:152111","message":"NAV must be positive","observed_at":null,"row_number":1156,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:152114","message":"NAV must be positive","observed_at":null,"row_number":1157,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:152112","message":"NAV must be positive","observed_at":null,"row_number":1158,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:152113","message":"NAV must be positive","observed_at":null,"row_number":1159,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:152120","message":"NAV must be positive","observed_at":null,"row_number":1160,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:152122","message":"NAV must be positive","observed_at":null,"row_number":1161,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:152119","message":"NAV must be positive","observed_at":null,"row_number":1162,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:152121","message":"NAV must be positive","observed_at":null,"row_number":1163,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147951","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1276,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147952","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1277,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147948","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1278,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147950","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1279,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147936","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1280,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147953","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1281,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147949","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1282,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:149412","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1284,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:149414","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1285,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:149415","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1286,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:149413","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1287,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147516","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1388,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147515","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1389,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147513","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1390,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147514","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1391,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147517","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1392,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147519","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1393,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147512","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1394,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147518","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1395,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147563","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1399,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147564","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1400,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147566","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1401,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147565","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1402,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:149471","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1403,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:149470","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1404,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:100814","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1494,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:120785","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1495,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:124266","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1496,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:120786","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1497,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:124265","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1498,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:100813","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":1499,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148313","message":"NAV must be positive","observed_at":null,"row_number":1525,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148314","message":"NAV must be positive","observed_at":null,"row_number":1533,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148318","message":"NAV must be positive","observed_at":null,"row_number":1534,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148013","message":"NAV must be positive","observed_at":null,"row_number":1535,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148015","message":"NAV must be positive","observed_at":null,"row_number":1536,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148010","message":"NAV must be positive","observed_at":null,"row_number":1537,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148004","message":"NAV must be positive","observed_at":null,"row_number":1538,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148009","message":"NAV must be positive","observed_at":null,"row_number":1539,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148003","message":"NAV must be positive","observed_at":null,"row_number":1540,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148007","message":"NAV must be positive","observed_at":null,"row_number":1541,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148017","message":"NAV must be positive","observed_at":null,"row_number":1542,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148018","message":"NAV must be positive","observed_at":null,"row_number":1543,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148016","message":"NAV must be positive","observed_at":null,"row_number":1544,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148011","message":"NAV must be positive","observed_at":null,"row_number":1545,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148012","message":"NAV must be positive","observed_at":null,"row_number":1546,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148014","message":"NAV must be positive","observed_at":null,"row_number":1547,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148312","message":"NAV must be positive","observed_at":null,"row_number":1548,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148311","message":"NAV must be positive","observed_at":null,"row_number":1549,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148319","message":"NAV must be positive","observed_at":null,"row_number":1550,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148317","message":"NAV must be positive","observed_at":null,"row_number":1551,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148008","message":"NAV must be positive","observed_at":null,"row_number":1552,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148002","message":"NAV must be positive","observed_at":null,"row_number":1553,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148001","message":"NAV must be positive","observed_at":null,"row_number":1554,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148005","message":"NAV must be positive","observed_at":null,"row_number":1555,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148315","message":"NAV must be positive","observed_at":null,"row_number":1556,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:101246","message":"NAV must be positive","observed_at":null,"row_number":1559,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148006","message":"NAV must be positive","observed_at":null,"row_number":1560,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148316","message":"NAV must be positive","observed_at":null,"row_number":1561,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:101237","message":"NAV must be positive","observed_at":null,"row_number":1562,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:109574","message":"NAV must be positive","observed_at":null,"row_number":1594,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147975","message":"NAV must be positive","observed_at":null,"row_number":1605,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147976","message":"NAV must be positive","observed_at":null,"row_number":1606,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147980","message":"NAV must be positive","observed_at":null,"row_number":1607,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147979","message":"NAV must be positive","observed_at":null,"row_number":1608,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147977","message":"NAV must be positive","observed_at":null,"row_number":1609,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147971","message":"NAV must be positive","observed_at":null,"row_number":1610,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147974","message":"NAV must be positive","observed_at":null,"row_number":1611,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147973","message":"NAV must be positive","observed_at":null,"row_number":1612,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147978","message":"NAV must be positive","observed_at":null,"row_number":1613,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147970","message":"NAV must be positive","observed_at":null,"row_number":1614,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147972","message":"NAV must be positive","observed_at":null,"row_number":1615,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147869","message":"NAV must be positive","observed_at":null,"row_number":3649,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147868","message":"NAV must be positive","observed_at":null,"row_number":3650,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147865","message":"NAV must be positive","observed_at":null,"row_number":3651,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147866","message":"NAV must be positive","observed_at":null,"row_number":3652,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147864","message":"NAV must be positive","observed_at":null,"row_number":3653,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147867","message":"NAV must be positive","observed_at":null,"row_number":3654,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154466","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":5371,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148302","message":"NAV must be positive","observed_at":null,"row_number":6394,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148298","message":"NAV must be positive","observed_at":null,"row_number":6395,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148297","message":"NAV must be positive","observed_at":null,"row_number":6396,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148299","message":"NAV must be positive","observed_at":null,"row_number":6397,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148300","message":"NAV must be positive","observed_at":null,"row_number":6398,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148301","message":"NAV must be positive","observed_at":null,"row_number":6399,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148291","message":"NAV must be positive","observed_at":null,"row_number":6414,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148294","message":"NAV must be positive","observed_at":null,"row_number":6415,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148295","message":"NAV must be positive","observed_at":null,"row_number":6416,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148296","message":"NAV must be positive","observed_at":null,"row_number":6427,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148293","message":"NAV must be positive","observed_at":null,"row_number":6428,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148292","message":"NAV must be positive","observed_at":null,"row_number":6430,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148276","message":"NAV must be positive","observed_at":null,"row_number":6733,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148277","message":"NAV must be positive","observed_at":null,"row_number":6734,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148275","message":"NAV must be positive","observed_at":null,"row_number":6735,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148278","message":"NAV must be positive","observed_at":null,"row_number":6736,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148282","message":"NAV must be positive","observed_at":null,"row_number":6737,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148281","message":"NAV must be positive","observed_at":null,"row_number":6738,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148273","message":"NAV must be positive","observed_at":null,"row_number":6755,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148274","message":"NAV must be positive","observed_at":null,"row_number":6756,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148279","message":"NAV must be positive","observed_at":null,"row_number":6757,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148280","message":"NAV must be positive","observed_at":null,"row_number":6758,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148265","message":"NAV must be positive","observed_at":null,"row_number":7080,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148266","message":"NAV must be positive","observed_at":null,"row_number":7088,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148267","message":"NAV must be positive","observed_at":null,"row_number":7089,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148270","message":"NAV must be positive","observed_at":null,"row_number":7090,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148272","message":"NAV must be positive","observed_at":null,"row_number":7091,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148268","message":"NAV must be positive","observed_at":null,"row_number":7092,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148269","message":"NAV must be positive","observed_at":null,"row_number":7093,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148271","message":"NAV must be positive","observed_at":null,"row_number":7103,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:119289","message":"NAV must be positive","observed_at":null,"row_number":8207,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:100532","message":"NAV must be positive","observed_at":null,"row_number":8210,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154591","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8879,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154589","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8880,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154592","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8881,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154583","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8882,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154586","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8883,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154581","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8884,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154590","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8885,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:119414","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8906,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:119415","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8907,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:119416","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8908,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:116803","message":"NAV must be positive","observed_at":null,"row_number":8910,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:111707","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8911,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:111704","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8912,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:111705","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8913,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:101408","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8918,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:101407","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8919,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154784","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8937,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154782","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8938,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154783","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8939,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154781","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8940,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154780","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":8941,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:139535","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9037,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:139536","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9038,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:139538","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9039,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:139534","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9040,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:139537","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9041,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:139541","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9042,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:134427","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9068,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:120558","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9069,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:141768","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9070,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:140913","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9071,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:120304","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9072,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:140504","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9073,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:120794","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9074,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:140024","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9075,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:120777","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9076,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:102008","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9077,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:102009","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9078,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:102007","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9079,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:133973","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9080,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:102010","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9081,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:140517","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9082,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:139838","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9083,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:102012","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9084,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:144475","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9085,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:102011","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9086,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:135721","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9087,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:102013","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9088,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:145969","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9092,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:145966","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9093,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:145971","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9094,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:145967","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9095,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:145970","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9096,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:145963","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9097,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:145965","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9098,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:145968","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9099,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:145972","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9100,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:145964","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9101,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148284","message":"NAV must be positive","observed_at":null,"row_number":9306,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148289","message":"NAV must be positive","observed_at":null,"row_number":9307,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148290","message":"NAV must be positive","observed_at":null,"row_number":9308,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148287","message":"NAV must be positive","observed_at":null,"row_number":9309,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148283","message":"NAV must be positive","observed_at":null,"row_number":9324,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148288","message":"NAV must be positive","observed_at":null,"row_number":9325,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148285","message":"NAV must be positive","observed_at":null,"row_number":9326,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:148286","message":"NAV must be positive","observed_at":null,"row_number":9327,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147197","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9666,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147196","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9667,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147195","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9668,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:149988","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9669,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:149991","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9670,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:149990","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9671,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:149989","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9672,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147194","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9673,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147193","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9674,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147198","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9675,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:152151","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9711,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:152152","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9712,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:152154","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9713,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:152153","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9714,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154736","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9763,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154737","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9764,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154705","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9779,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154706","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9780,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154711","message":"AMFI observation date is after file retrieval date","observed_at":null,"row_number":9781,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154676","message":"NAV must be positive","observed_at":null,"row_number":9880,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154672","message":"NAV must be positive","observed_at":null,"row_number":9887,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154674","message":"NAV must be positive","observed_at":null,"row_number":9888,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154675","message":"NAV must be positive","observed_at":null,"row_number":9889,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154677","message":"NAV must be positive","observed_at":null,"row_number":9890,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154688","message":"NAV must be positive","observed_at":null,"row_number":9891,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154689","message":"NAV must be positive","observed_at":null,"row_number":9892,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154690","message":"NAV must be positive","observed_at":null,"row_number":9893,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154691","message":"NAV must be positive","observed_at":null,"row_number":9894,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154678","message":"NAV must be positive","observed_at":null,"row_number":9895,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154679","message":"NAV must be positive","observed_at":null,"row_number":9896,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154680","message":"NAV must be positive","observed_at":null,"row_number":9897,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154681","message":"NAV must be positive","observed_at":null,"row_number":9898,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154682","message":"NAV must be positive","observed_at":null,"row_number":9899,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154683","message":"NAV must be positive","observed_at":null,"row_number":9900,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154684","message":"NAV must be positive","observed_at":null,"row_number":9901,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154685","message":"NAV must be positive","observed_at":null,"row_number":9902,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154686","message":"NAV must be positive","observed_at":null,"row_number":9903,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154687","message":"NAV must be positive","observed_at":null,"row_number":9904,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:154673","message":"NAV must be positive","observed_at":null,"row_number":9905,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147673","message":"NAV must be positive","observed_at":null,"row_number":10288,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147681","message":"NAV must be positive","observed_at":null,"row_number":10289,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147675","message":"NAV must be positive","observed_at":null,"row_number":10290,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147676","message":"NAV must be positive","observed_at":null,"row_number":10291,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147677","message":"NAV must be positive","observed_at":null,"row_number":10292,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147682","message":"NAV must be positive","observed_at":null,"row_number":10293,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147674","message":"NAV must be positive","observed_at":null,"row_number":10294,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147678","message":"NAV must be positive","observed_at":null,"row_number":10295,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147679","message":"NAV must be positive","observed_at":null,"row_number":10296,"source_file":"NAVAll-2026-12-05.txt"}
+{"code":"INVALID_AMFI_ROW","instrument_id":"AMFI:147680","message":"NAV must be positive","observed_at":null,"row_number":10297,"source_file":"NAVAll-2026-12-05.txt"}

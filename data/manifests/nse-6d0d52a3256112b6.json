@@ -1,0 +1,27 @@
+{
+  "coverage_end": "2026-12-04",
+  "coverage_start": "2023-12-05",
+  "dataset": "nse",
+  "excluded_count": 5,
+  "exclusions_file": "manifests/exclusions-nse.jsonl",
+  "file_size_bytes": 127308,
+  "instrument_count": 1,
+  "license_access_notes": "Locally supplied NSE security-wise EOD data. Subscription, permitted use and redistribution rights must be confirmed; no redistribution is assumed.",
+  "metadata": {
+    "non_eq_rows_excluded": "5",
+    "price_unit": "integer paise per share",
+    "return_adjustment_status": "unadjusted; corporate actions separate",
+    "schema": "NSE security-wise 15-column CSV",
+    "series_id": "securitywise-SUNPHARMA",
+    "source_series_counts": "{\"BL\": 5, \"EQ\": 745}"
+  },
+  "original_filename": "05-12-2023-TO-04-12-2026-SUNPHARMA-ALL-N.csv",
+  "processed_file": "processed/equities/securitywise-SUNPHARMA.jsonl",
+  "processed_sha256": "7e5382429f2a69d28414b652492f1972b31492ee1be85c66b8779e6e391c3322",
+  "processed_total_records": 745,
+  "processing_status": "imported_with_exclusions",
+  "record_count": 745,
+  "retrieved_at": "2026-12-05T08:53:11.542071+00:00",
+  "sha256": "6d0d52a3256112b60a17b464acbcad2186d5e6301c90abc6c7b777b1bce77a80",
+  "source_url": "https://www.nseindia.com/all-reports"
+}

@@ -1,0 +1,27 @@
+{
+  "coverage_end": "2026-12-04",
+  "coverage_start": "2023-12-05",
+  "dataset": "nse",
+  "excluded_count": 13,
+  "exclusions_file": "manifests/exclusions-nse.jsonl",
+  "file_size_bytes": 130770,
+  "instrument_count": 1,
+  "license_access_notes": "Locally supplied NSE security-wise EOD data. Subscription, permitted use and redistribution rights must be confirmed; no redistribution is assumed.",
+  "metadata": {
+    "non_eq_rows_excluded": "13",
+    "price_unit": "integer paise per share",
+    "return_adjustment_status": "unadjusted; corporate actions separate",
+    "schema": "NSE security-wise 15-column CSV",
+    "series_id": "securitywise-BHARTIARTL",
+    "source_series_counts": "{\"BL\": 13, \"EQ\": 745}"
+  },
+  "original_filename": "05-12-2023-TO-04-12-2026-BHARTIARTL-ALL-N.csv",
+  "processed_file": "processed/equities/securitywise-BHARTIARTL.jsonl",
+  "processed_sha256": "83bcb7ec38e0e41d9380a976c7ad4cc967d7e41f252c2479f44bb67ce38a0f0e",
+  "processed_total_records": 745,
+  "processing_status": "imported_with_exclusions",
+  "record_count": 745,
+  "retrieved_at": "2026-12-05T08:52:46.638613+00:00",
+  "sha256": "ed00f0b31a2ec3edc66cf31b224bcb0f7814dca75fe2b20ef373ccf5e6373b69",
+  "source_url": "https://www.nseindia.com/all-reports"
+}

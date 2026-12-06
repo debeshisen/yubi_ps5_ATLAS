@@ -1,0 +1,618 @@
+{
+  "all_passed": true,
+  "benchmark_sessions": {
+    "PR": 745,
+    "TRI": 745
+  },
+  "schema_version": 1,
+  "source_directory": "data\\raw\\nse_equity",
+  "symbols": {
+    "BHARTIARTL": {
+      "date_end": "2026-12-04",
+      "date_start": "2023-12-05",
+      "deliverable_percentage_warnings": [
+        {
+          "calculated_percent": "61.4986",
+          "date": "2026-09-11",
+          "reported_percent": "71.18"
+        }
+      ],
+      "duplicate_dates": [],
+      "encoding": "utf-8-sig",
+      "eq_null_cells_by_field": {},
+      "eq_rows": 745,
+      "eq_unique_dates": 745,
+      "invalid_eq_rows": [],
+      "large_adjacent_moves_over_15pct": [],
+      "nifty_pr_extra": [],
+      "nifty_pr_missing": [],
+      "nifty_pr_overlap_sessions": 745,
+      "nifty_tri_extra": [],
+      "nifty_tri_missing": [],
+      "nifty_tri_overlap_sessions": 745,
+      "non_eq_rows_excluded": 13,
+      "schema": [
+        "Symbol  ",
+        "Series  ",
+        "Date  ",
+        "Prev Close  ",
+        "Open Price  ",
+        "High Price  ",
+        "Low Price  ",
+        "Last Price  ",
+        "Close Price  ",
+        "Average Price ",
+        "Total Traded Quantity  ",
+        "Turnover \u20b9  ",
+        "No. of Trades  ",
+        "Deliverable Qty  ",
+        "% Dly Qt to Traded Qty  "
+      ],
+      "series_counts": {
+        "BL": 13,
+        "EQ": 745
+      },
+      "sha256": "ed00f0b31a2ec3edc66cf31b224bcb0f7814dca75fe2b20ef373ccf5e6373b69",
+      "size_bytes": 130770,
+      "source_file": "05-12-2023-TO-04-12-2026-BHARTIARTL-ALL-N.csv",
+      "source_rows": 758,
+      "validation_passed": true
+    },
+    "HDFCBANK": {
+      "date_end": "2026-12-04",
+      "date_start": "2023-12-05",
+      "deliverable_percentage_warnings": [
+        {
+          "calculated_percent": "42.6866",
+          "date": "2026-09-11",
+          "reported_percent": "47.31"
+        }
+      ],
+      "duplicate_dates": [],
+      "encoding": "utf-8-sig",
+      "eq_null_cells_by_field": {},
+      "eq_rows": 745,
+      "eq_unique_dates": 745,
+      "invalid_eq_rows": [],
+      "large_adjacent_moves_over_15pct": [
+        {
+          "change_percent": "101.78",
+          "close": "1964.10",
+          "date": "2025-08-25",
+          "previous_close": "973.40"
+        }
+      ],
+      "nifty_pr_extra": [],
+      "nifty_pr_missing": [],
+      "nifty_pr_overlap_sessions": 745,
+      "nifty_tri_extra": [],
+      "nifty_tri_missing": [],
+      "nifty_tri_overlap_sessions": 745,
+      "non_eq_rows_excluded": 11,
+      "schema": [
+        "Symbol  ",
+        "Series  ",
+        "Date  ",
+        "Prev Close  ",
+        "Open Price  ",
+        "High Price  ",
+        "Low Price  ",
+        "Last Price  ",
+        "Close Price  ",
+        "Average Price ",
+        "Total Traded Quantity  ",
+        "Turnover \u20b9  ",
+        "No. of Trades  ",
+        "Deliverable Qty  ",
+        "% Dly Qt to Traded Qty  "
+      ],
+      "series_counts": {
+        "BL": 10,
+        "EQ": 745,
+        "T0": 1
+      },
+      "sha256": "0482e3b80d64e664e4c45adb9cccaae4cca13eee44cb59f3b4d00d5ff3d8d16e",
+      "size_bytes": 127078,
+      "source_file": "05-12-2023-TO-04-12-2026-HDFCBANK-ALL-N.csv",
+      "source_rows": 756,
+      "validation_passed": true
+    },
+    "ICICIBANK": {
+      "date_end": "2026-12-04",
+      "date_start": "2023-12-05",
+      "deliverable_percentage_warnings": [
+        {
+          "calculated_percent": "58.0010",
+          "date": "2026-09-11",
+          "reported_percent": "63.26"
+        }
+      ],
+      "duplicate_dates": [],
+      "encoding": "utf-8-sig",
+      "eq_null_cells_by_field": {},
+      "eq_rows": 745,
+      "eq_unique_dates": 745,
+      "invalid_eq_rows": [],
+      "large_adjacent_moves_over_15pct": [],
+      "nifty_pr_extra": [],
+      "nifty_pr_missing": [],
+      "nifty_pr_overlap_sessions": 745,
+      "nifty_tri_extra": [],
+      "nifty_tri_missing": [],
+      "nifty_tri_overlap_sessions": 745,
+      "non_eq_rows_excluded": 9,
+      "schema": [
+        "Symbol  ",
+        "Series  ",
+        "Date  ",
+        "Prev Close  ",
+        "Open Price  ",
+        "High Price  ",
+        "Low Price  ",
+        "Last Price  ",
+        "Close Price  ",
+        "Average Price ",
+        "Total Traded Quantity  ",
+        "Turnover \u20b9  ",
+        "No. of Trades  ",
+        "Deliverable Qty  ",
+        "% Dly Qt to Traded Qty  "
+      ],
+      "series_counts": {
+        "BL": 9,
+        "EQ": 745
+      },
+      "sha256": "fa6bd29cc763bbfe7a5ac1c0a414b5df5154148b7310ddf691debcc7a46bd362",
+      "size_bytes": 130627,
+      "source_file": "05-12-2023-TO-04-12-2026-ICICIBANK-ALL-N.csv",
+      "source_rows": 754,
+      "validation_passed": true
+    },
+    "INFY": {
+      "date_end": "2026-12-04",
+      "date_start": "2023-12-05",
+      "deliverable_percentage_warnings": [
+        {
+          "calculated_percent": "50.4192",
+          "date": "2026-09-11",
+          "reported_percent": "56.59"
+        }
+      ],
+      "duplicate_dates": [],
+      "encoding": "utf-8-sig",
+      "eq_null_cells_by_field": {},
+      "eq_rows": 745,
+      "eq_unique_dates": 745,
+      "invalid_eq_rows": [],
+      "large_adjacent_moves_over_15pct": [],
+      "nifty_pr_extra": [],
+      "nifty_pr_missing": [],
+      "nifty_pr_overlap_sessions": 745,
+      "nifty_tri_extra": [],
+      "nifty_tri_missing": [],
+      "nifty_tri_overlap_sessions": 745,
+      "non_eq_rows_excluded": 11,
+      "schema": [
+        "Symbol  ",
+        "Series  ",
+        "Date  ",
+        "Prev Close  ",
+        "Open Price  ",
+        "High Price  ",
+        "Low Price  ",
+        "Last Price  ",
+        "Close Price  ",
+        "Average Price ",
+        "Total Traded Quantity  ",
+        "Turnover \u20b9  ",
+        "No. of Trades  ",
+        "Deliverable Qty  ",
+        "% Dly Qt to Traded Qty  "
+      ],
+      "series_counts": {
+        "BL": 9,
+        "EQ": 745,
+        "T0": 2
+      },
+      "sha256": "2394ca865b872fe5da003de3a0924c17552168e2a3e24223b696d9b3faa36627",
+      "size_bytes": 126338,
+      "source_file": "05-12-2023-TO-04-12-2026-INFY-ALL-N.csv",
+      "source_rows": 756,
+      "validation_passed": true
+    },
+    "ITC": {
+      "date_end": "2026-12-04",
+      "date_start": "2023-12-05",
+      "deliverable_percentage_warnings": [
+        {
+          "calculated_percent": "51.5960",
+          "date": "2026-09-11",
+          "reported_percent": "58.39"
+        },
+        {
+          "calculated_percent": "65.6033",
+          "date": "2025-10-21",
+          "reported_percent": "65.64"
+        }
+      ],
+      "duplicate_dates": [],
+      "encoding": "utf-8-sig",
+      "eq_null_cells_by_field": {},
+      "eq_rows": 745,
+      "eq_unique_dates": 745,
+      "invalid_eq_rows": [],
+      "large_adjacent_moves_over_15pct": [],
+      "nifty_pr_extra": [],
+      "nifty_pr_missing": [],
+      "nifty_pr_overlap_sessions": 745,
+      "nifty_tri_extra": [],
+      "nifty_tri_missing": [],
+      "nifty_tri_overlap_sessions": 745,
+      "non_eq_rows_excluded": 4,
+      "schema": [
+        "Symbol  ",
+        "Series  ",
+        "Date  ",
+        "Prev Close  ",
+        "Open Price  ",
+        "High Price  ",
+        "Low Price  ",
+        "Last Price  ",
+        "Close Price  ",
+        "Average Price ",
+        "Total Traded Quantity  ",
+        "Turnover \u20b9  ",
+        "No. of Trades  ",
+        "Deliverable Qty  ",
+        "% Dly Qt to Traded Qty  "
+      ],
+      "series_counts": {
+        "BL": 4,
+        "EQ": 745
+      },
+      "sha256": "420bd0476c1263a5ea90faed4f90341c344abee40f43c3b448c81e5e7e9e6f77",
+      "size_bytes": 114784,
+      "source_file": "05-12-2023-TO-04-12-2026-ITC-ALL-N.csv",
+      "source_rows": 749,
+      "validation_passed": true
+    },
+    "LT": {
+      "date_end": "2026-12-04",
+      "date_start": "2023-12-05",
+      "deliverable_percentage_warnings": [
+        {
+          "calculated_percent": "43.9291",
+          "date": "2026-09-11",
+          "reported_percent": "50.54"
+        }
+      ],
+      "duplicate_dates": [],
+      "encoding": "utf-8-sig",
+      "eq_null_cells_by_field": {},
+      "eq_rows": 745,
+      "eq_unique_dates": 745,
+      "invalid_eq_rows": [],
+      "large_adjacent_moves_over_15pct": [],
+      "nifty_pr_extra": [],
+      "nifty_pr_missing": [],
+      "nifty_pr_overlap_sessions": 745,
+      "nifty_tri_extra": [],
+      "nifty_tri_missing": [],
+      "nifty_tri_overlap_sessions": 745,
+      "non_eq_rows_excluded": 7,
+      "schema": [
+        "Symbol  ",
+        "Series  ",
+        "Date  ",
+        "Prev Close  ",
+        "Open Price  ",
+        "High Price  ",
+        "Low Price  ",
+        "Last Price  ",
+        "Close Price  ",
+        "Average Price ",
+        "Total Traded Quantity  ",
+        "Turnover \u20b9  ",
+        "No. of Trades  ",
+        "Deliverable Qty  ",
+        "% Dly Qt to Traded Qty  "
+      ],
+      "series_counts": {
+        "BL": 7,
+        "EQ": 745
+      },
+      "sha256": "a2f04604f174ac5e320e9b71a9bc91fb5bff1aa6ae0354e5896f3704735be2d6",
+      "size_bytes": 122747,
+      "source_file": "05-12-2023-TO-04-12-2026-LT-ALL-N.csv",
+      "source_rows": 752,
+      "validation_passed": true
+    },
+    "MARUTI": {
+      "date_end": "2026-12-04",
+      "date_start": "2023-12-05",
+      "deliverable_percentage_warnings": [
+        {
+          "calculated_percent": "54.0319",
+          "date": "2026-09-11",
+          "reported_percent": "61.44"
+        }
+      ],
+      "duplicate_dates": [],
+      "encoding": "utf-8-sig",
+      "eq_null_cells_by_field": {},
+      "eq_rows": 745,
+      "eq_unique_dates": 745,
+      "invalid_eq_rows": [],
+      "large_adjacent_moves_over_15pct": [],
+      "nifty_pr_extra": [],
+      "nifty_pr_missing": [],
+      "nifty_pr_overlap_sessions": 745,
+      "nifty_tri_extra": [],
+      "nifty_tri_missing": [],
+      "nifty_tri_overlap_sessions": 745,
+      "non_eq_rows_excluded": 1,
+      "schema": [
+        "Symbol  ",
+        "Series  ",
+        "Date  ",
+        "Prev Close  ",
+        "Open Price  ",
+        "High Price  ",
+        "Low Price  ",
+        "Last Price  ",
+        "Close Price  ",
+        "Average Price ",
+        "Total Traded Quantity  ",
+        "Turnover \u20b9  ",
+        "No. of Trades  ",
+        "Deliverable Qty  ",
+        "% Dly Qt to Traded Qty  "
+      ],
+      "series_counts": {
+        "BL": 1,
+        "EQ": 745
+      },
+      "sha256": "224411a72346e91b75538170f9faa4e9dcb9aac23b4fab2fdfcbef9b32f89aaf",
+      "size_bytes": 128037,
+      "source_file": "05-12-2023-TO-04-12-2026-MARUTI-ALL-N.csv",
+      "source_rows": 746,
+      "validation_passed": true
+    },
+    "PAYTM": {
+      "date_end": "2026-12-04",
+      "date_start": "2023-12-05",
+      "deliverable_percentage_warnings": [
+        {
+          "calculated_percent": "31.7245",
+          "date": "2026-09-11",
+          "reported_percent": "35.19"
+        }
+      ],
+      "duplicate_dates": [],
+      "encoding": "utf-8-sig",
+      "eq_null_cells_by_field": {},
+      "eq_rows": 745,
+      "eq_unique_dates": 745,
+      "invalid_eq_rows": [],
+      "large_adjacent_moves_over_15pct": [
+        {
+          "change_percent": "25.00",
+          "close": "609.00",
+          "date": "2024-02-01",
+          "previous_close": "487.20"
+        },
+        {
+          "change_percent": "24.99",
+          "close": "761.20",
+          "date": "2024-01-31",
+          "previous_close": "609.00"
+        },
+        {
+          "change_percent": "22.94",
+          "close": "813.05",
+          "date": "2023-12-06",
+          "previous_close": "661.35"
+        }
+      ],
+      "nifty_pr_extra": [],
+      "nifty_pr_missing": [],
+      "nifty_pr_overlap_sessions": 745,
+      "nifty_tri_extra": [],
+      "nifty_tri_missing": [],
+      "nifty_tri_overlap_sessions": 745,
+      "non_eq_rows_excluded": 13,
+      "schema": [
+        "Symbol  ",
+        "Series  ",
+        "Date  ",
+        "Prev Close  ",
+        "Open Price  ",
+        "High Price  ",
+        "Low Price  ",
+        "Last Price  ",
+        "Close Price  ",
+        "Average Price ",
+        "Total Traded Quantity  ",
+        "Turnover \u20b9  ",
+        "No. of Trades  ",
+        "Deliverable Qty  ",
+        "% Dly Qt to Traded Qty  "
+      ],
+      "series_counts": {
+        "BL": 13,
+        "EQ": 745
+      },
+      "sha256": "002f5423528b7df4a824160f54f6ea3153675f28c7c9598fd2ef776d4040840c",
+      "size_bytes": 119981,
+      "source_file": "05-12-2023-TO-04-12-2026-PAYTM-ALL-N.csv",
+      "source_rows": 758,
+      "validation_passed": true
+    },
+    "RELIANCE": {
+      "date_end": "2026-12-04",
+      "date_start": "2023-12-05",
+      "deliverable_percentage_warnings": [
+        {
+          "calculated_percent": "46.2678",
+          "date": "2026-09-11",
+          "reported_percent": "54.50"
+        }
+      ],
+      "duplicate_dates": [],
+      "encoding": "utf-8-sig",
+      "eq_null_cells_by_field": {},
+      "eq_rows": 745,
+      "eq_unique_dates": 745,
+      "invalid_eq_rows": [],
+      "large_adjacent_moves_over_15pct": [
+        {
+          "change_percent": "99.03",
+          "close": "2655.70",
+          "date": "2024-10-25",
+          "previous_close": "1334.35"
+        }
+      ],
+      "nifty_pr_extra": [],
+      "nifty_pr_missing": [],
+      "nifty_pr_overlap_sessions": 745,
+      "nifty_tri_extra": [],
+      "nifty_tri_missing": [],
+      "nifty_tri_overlap_sessions": 745,
+      "non_eq_rows_excluded": 12,
+      "schema": [
+        "Symbol  ",
+        "Series  ",
+        "Date  ",
+        "Prev Close  ",
+        "Open Price  ",
+        "High Price  ",
+        "Low Price  ",
+        "Last Price  ",
+        "Close Price  ",
+        "Average Price ",
+        "Total Traded Quantity  ",
+        "Turnover \u20b9  ",
+        "No. of Trades  ",
+        "Deliverable Qty  ",
+        "% Dly Qt to Traded Qty  "
+      ],
+      "series_counts": {
+        "BL": 9,
+        "EQ": 745,
+        "T0": 3
+      },
+      "sha256": "2fa8c014ad1b9ce07ec3bce89526c65a394d54a73461b439451569b1acf6ae7c",
+      "size_bytes": 130238,
+      "source_file": "05-12-2023-TO-04-12-2026-RELIANCE-ALL-N.csv",
+      "source_rows": 757,
+      "validation_passed": true
+    },
+    "SUNPHARMA": {
+      "date_end": "2026-12-04",
+      "date_start": "2023-12-05",
+      "deliverable_percentage_warnings": [
+        {
+          "calculated_percent": "62.0704",
+          "date": "2026-09-11",
+          "reported_percent": "71.97"
+        },
+        {
+          "calculated_percent": "57.0111",
+          "date": "2025-10-21",
+          "reported_percent": "57.10"
+        }
+      ],
+      "duplicate_dates": [],
+      "encoding": "utf-8-sig",
+      "eq_null_cells_by_field": {},
+      "eq_rows": 745,
+      "eq_unique_dates": 745,
+      "invalid_eq_rows": [],
+      "large_adjacent_moves_over_15pct": [],
+      "nifty_pr_extra": [],
+      "nifty_pr_missing": [],
+      "nifty_pr_overlap_sessions": 745,
+      "nifty_tri_extra": [],
+      "nifty_tri_missing": [],
+      "nifty_tri_overlap_sessions": 745,
+      "non_eq_rows_excluded": 5,
+      "schema": [
+        "Symbol  ",
+        "Series  ",
+        "Date  ",
+        "Prev Close  ",
+        "Open Price  ",
+        "High Price  ",
+        "Low Price  ",
+        "Last Price  ",
+        "Close Price  ",
+        "Average Price ",
+        "Total Traded Quantity  ",
+        "Turnover \u20b9  ",
+        "No. of Trades  ",
+        "Deliverable Qty  ",
+        "% Dly Qt to Traded Qty  "
+      ],
+      "series_counts": {
+        "BL": 5,
+        "EQ": 745
+      },
+      "sha256": "6d0d52a3256112b60a17b464acbcad2186d5e6301c90abc6c7b777b1bce77a80",
+      "size_bytes": 127308,
+      "source_file": "05-12-2023-TO-04-12-2026-SUNPHARMA-ALL-N.csv",
+      "source_rows": 750,
+      "validation_passed": true
+    },
+    "TCS": {
+      "date_end": "2026-12-04",
+      "date_start": "2023-12-05",
+      "deliverable_percentage_warnings": [
+        {
+          "calculated_percent": "46.3905",
+          "date": "2026-09-11",
+          "reported_percent": "50.96"
+        }
+      ],
+      "duplicate_dates": [],
+      "encoding": "utf-8-sig",
+      "eq_null_cells_by_field": {},
+      "eq_rows": 745,
+      "eq_unique_dates": 745,
+      "invalid_eq_rows": [],
+      "large_adjacent_moves_over_15pct": [],
+      "nifty_pr_extra": [],
+      "nifty_pr_missing": [],
+      "nifty_pr_overlap_sessions": 745,
+      "nifty_tri_extra": [],
+      "nifty_tri_missing": [],
+      "nifty_tri_overlap_sessions": 745,
+      "non_eq_rows_excluded": 5,
+      "schema": [
+        "Symbol  ",
+        "Series  ",
+        "Date  ",
+        "Prev Close  ",
+        "Open Price  ",
+        "High Price  ",
+        "Low Price  ",
+        "Last Price  ",
+        "Close Price  ",
+        "Average Price ",
+        "Total Traded Quantity  ",
+        "Turnover \u20b9  ",
+        "No. of Trades  ",
+        "Deliverable Qty  ",
+        "% Dly Qt to Traded Qty  "
+      ],
+      "series_counts": {
+        "BL": 5,
+        "EQ": 745
+      },
+      "sha256": "7f68ef2da0f0e97dab85ce301d7149e3072aaed8da0e4910f58d0ac0090665ac",
+      "size_bytes": 123774,
+      "source_file": "05-12-2023-TO-04-12-2026-TCS-ALL-N.csv",
+      "source_rows": 750,
+      "validation_passed": true
+    }
+  }
+}

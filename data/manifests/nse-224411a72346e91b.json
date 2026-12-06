@@ -1,0 +1,27 @@
+{
+  "coverage_end": "2026-12-04",
+  "coverage_start": "2023-12-05",
+  "dataset": "nse",
+  "excluded_count": 1,
+  "exclusions_file": "manifests/exclusions-nse.jsonl",
+  "file_size_bytes": 128037,
+  "instrument_count": 1,
+  "license_access_notes": "Locally supplied NSE security-wise EOD data. Subscription, permitted use and redistribution rights must be confirmed; no redistribution is assumed.",
+  "metadata": {
+    "non_eq_rows_excluded": "1",
+    "price_unit": "integer paise per share",
+    "return_adjustment_status": "unadjusted; corporate actions separate",
+    "schema": "NSE security-wise 15-column CSV",
+    "series_id": "securitywise-MARUTI",
+    "source_series_counts": "{\"BL\": 1, \"EQ\": 745}"
+  },
+  "original_filename": "05-12-2023-TO-04-12-2026-MARUTI-ALL-N.csv",
+  "processed_file": "processed/equities/securitywise-MARUTI.jsonl",
+  "processed_sha256": "16be1a5920128af61c739b0f78a3e5519a08736751809f75e0235dccb0ed7acf",
+  "processed_total_records": 745,
+  "processing_status": "imported_with_exclusions",
+  "record_count": 745,
+  "retrieved_at": "2026-12-05T08:52:56.817623+00:00",
+  "sha256": "224411a72346e91b75538170f9faa4e9dcb9aac23b4fab2fdfcbef9b32f89aaf",
+  "source_url": "https://www.nseindia.com/all-reports"
+}

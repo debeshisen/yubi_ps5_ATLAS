@@ -1,0 +1,27 @@
+{
+  "coverage_end": "2026-12-04",
+  "coverage_start": "2023-12-05",
+  "dataset": "nse",
+  "excluded_count": 4,
+  "exclusions_file": "manifests/exclusions-nse.jsonl",
+  "file_size_bytes": 114784,
+  "instrument_count": 1,
+  "license_access_notes": "Locally supplied NSE security-wise EOD data. Subscription, permitted use and redistribution rights must be confirmed; no redistribution is assumed.",
+  "metadata": {
+    "non_eq_rows_excluded": "4",
+    "price_unit": "integer paise per share",
+    "return_adjustment_status": "unadjusted; corporate actions separate",
+    "schema": "NSE security-wise 15-column CSV",
+    "series_id": "securitywise-ITC",
+    "source_series_counts": "{\"BL\": 4, \"EQ\": 745}"
+  },
+  "original_filename": "05-12-2023-TO-04-12-2026-ITC-ALL-N.csv",
+  "processed_file": "processed/equities/securitywise-ITC.jsonl",
+  "processed_sha256": "9a88215bb69d060fc591ddb6b8b383776f98cd349951734e369c035668a0b25b",
+  "processed_total_records": 745,
+  "processing_status": "imported_with_exclusions",
+  "record_count": 745,
+  "retrieved_at": "2026-12-05T08:52:26.062950+00:00",
+  "sha256": "420bd0476c1263a5ea90faed4f90341c344abee40f43c3b448c81e5e7e9e6f77",
+  "source_url": "https://www.nseindia.com/all-reports"
+}

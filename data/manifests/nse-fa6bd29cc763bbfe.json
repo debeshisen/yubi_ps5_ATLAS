@@ -1,0 +1,27 @@
+{
+  "coverage_end": "2026-12-04",
+  "coverage_start": "2023-12-05",
+  "dataset": "nse",
+  "excluded_count": 9,
+  "exclusions_file": "manifests/exclusions-nse.jsonl",
+  "file_size_bytes": 130627,
+  "instrument_count": 1,
+  "license_access_notes": "Locally supplied NSE security-wise EOD data. Subscription, permitted use and redistribution rights must be confirmed; no redistribution is assumed.",
+  "metadata": {
+    "non_eq_rows_excluded": "9",
+    "price_unit": "integer paise per share",
+    "return_adjustment_status": "unadjusted; corporate actions separate",
+    "schema": "NSE security-wise 15-column CSV",
+    "series_id": "securitywise-ICICIBANK",
+    "source_series_counts": "{\"BL\": 9, \"EQ\": 745}"
+  },
+  "original_filename": "05-12-2023-TO-04-12-2026-ICICIBANK-ALL-N.csv",
+  "processed_file": "processed/equities/securitywise-ICICIBANK.jsonl",
+  "processed_sha256": "53769db2b431858019251832577ce1431ef5f46050895ca0b756a2f6e2002425",
+  "processed_total_records": 745,
+  "processing_status": "imported_with_exclusions",
+  "record_count": 745,
+  "retrieved_at": "2026-12-05T08:53:22.603727+00:00",
+  "sha256": "fa6bd29cc763bbfe7a5ac1c0a414b5df5154148b7310ddf691debcc7a46bd362",
+  "source_url": "https://www.nseindia.com/all-reports"
+}

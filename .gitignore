@@ -1,0 +1,43 @@
+# Python environments and generated build/test files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Credentials and machine-local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets/
+credentials/
+*credentials*.json
+*secret*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local/private and licensed market data or generated demo state
+/data/raw/
+/data/processed/
+/data/dashboard_demo/
+/data/backtest/runs/
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+*.tmp
+
+# Editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,27 @@
+{
+  "coverage_end": "2026-12-04",
+  "coverage_start": "2023-12-05",
+  "dataset": "nse",
+  "excluded_count": 12,
+  "exclusions_file": "manifests/exclusions-nse.jsonl",
+  "file_size_bytes": 130238,
+  "instrument_count": 1,
+  "license_access_notes": "Locally supplied NSE security-wise EOD data. Subscription, permitted use and redistribution rights must be confirmed; no redistribution is assumed.",
+  "metadata": {
+    "non_eq_rows_excluded": "12",
+    "price_unit": "integer paise per share",
+    "return_adjustment_status": "unadjusted; corporate actions separate",
+    "schema": "NSE security-wise 15-column CSV",
+    "series_id": "securitywise-RELIANCE",
+    "source_series_counts": "{\"BL\": 9, \"EQ\": 745, \"T0\": 3}"
+  },
+  "original_filename": "05-12-2023-TO-04-12-2026-RELIANCE-ALL-N.csv",
+  "processed_file": "processed/equities/securitywise-RELIANCE.jsonl",
+  "processed_sha256": "e296f82a43ba493fda2bc094ca792b0fa32a22e8f494ccdbc1549906b004718b",
+  "processed_total_records": 745,
+  "processing_status": "imported_with_exclusions",
+  "record_count": 745,
+  "retrieved_at": "2026-12-05T08:49:31.293790+00:00",
+  "sha256": "2fa8c014ad1b9ce07ec3bce89526c65a394d54a73461b439451569b1acf6ae7c",
+  "source_url": "https://www.nseindia.com/all-reports"
+}

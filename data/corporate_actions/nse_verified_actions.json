@@ -1,0 +1,54 @@
+{
+  "actions": [
+    {
+      "action_type": "BONUS",
+      "available_at": "2024-10-18T23:59:00+05:30",
+      "effective_date": "2024-10-28",
+      "instrument_id": "NSEEQ:RELIANCE",
+      "record_date": "2024-10-28",
+      "ratio_new": 1,
+      "ratio_old": 1,
+      "source_note": "NSE corporate action circular FAOP64621; 1:1 bonus, ex/effective 28-Oct-2024. Availability uses conservative end-of-publication-date because intraday release time is not represented in the source record.",
+      "source_url": "https://nsearchives.nseindia.com/content/circulars/FAOP64621.pdf"
+    },
+    {
+      "action_type": "DEMERGER",
+      "available_at": "2024-12-30T15:31:00+05:30",
+      "child_instrument_id": "NSEEQ:ITCHOTELS",
+      "effective_date": "2025-01-01",
+      "instrument_id": "NSEEQ:ITC",
+      "payment_date": "2025-01-11",
+      "record_date": "2025-01-06",
+      "source_note": "NSE-filed scheme states appointed/effective date 01-Jan-2025 and entitlement of 1 ITC Hotels share for each 10 ITC shares; source filing is timestamped 30-Dec-2024 15:31. No standalone ITC Hotels price series is included, so parent-only total-return reconstruction is blocked.",
+      "source_url": "https://nsearchives.nseindia.com/corporate/ITC_30122024153104_SELetter.pdf#page=6"
+    },
+    {
+      "action_type": "DIVIDEND",
+      "available_at": "2026-04-23T23:59:00+05:30",
+      "cash_per_share_paise": 2500,
+      "effective_date": "2026-06-10",
+      "instrument_id": "NSEEQ:INFY",
+      "payment_date": "2026-06-25",
+      "record_date": "2026-06-10",
+      "source_note": "Infosys NSE board outcome dated 23-Apr-2026 recommended final dividend Rs 25/share, record date 10-Jun-2026 and payment 25-Jun-2026, subject to shareholder approval; NSE FAOP73942 dated 28-Apr-2026 confirms Rs 25 and 10-Jun ex/effective date (https://nsearchives.nseindia.com/content/circulars/FAOP73942.pdf). Availability is conservatively the board-outcome publication date end. This is one verified event, not a complete dividend history.",
+      "source_url": "https://nsearchives.nseindia.com/corporate/Infosys_23042026170027_outcome.pdf#page=1"
+    },
+    {
+      "action_type": "BONUS",
+      "available_at": "2025-08-25T23:59:00+05:30",
+      "effective_date": "2025-08-26",
+      "instrument_id": "NSEEQ:HDFCBANK",
+      "record_date": "2025-08-27",
+      "ratio_new": 1,
+      "ratio_old": 1,
+      "source_note": "NSE corporate action circular FAOP69840; 1:1 bonus, ex/effective 26-Aug-2025. Availability uses conservative end-of-publication-date because the source record does not provide an intraday publication timestamp.",
+      "source_url": "https://nsearchives.nseindia.com/content/circulars/FAOP69840.pdf"
+    }
+  ],
+  "coverage": {
+    "dividend_events_complete": false,
+    "share_split_events_complete": false,
+    "share_action_universe_complete": false,
+    "note": "Only verified events listed above are recorded. No exhaustive ex-date dividend ledger or split search result was provided; no event is inferred from price jumps. Do not claim total-return corporate-action completeness."
+  }
+}

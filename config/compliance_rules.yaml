@@ -1,0 +1,20 @@
+# Illustrative simulation controls only. Not legal or regulatory limits.
+version: "atlas-rules-v1"
+limits:
+  maximum_issuer_concentration: "0.50"
+  maximum_sector_concentration: "0.65"
+  maximum_position_quantity: 100000000
+  permitted_liquidity_classes: [liquid, moderate]
+  max_price_age_seconds: 604800
+  require_availability_timestamp: true
+  allow_short_selling: false
+  remediation: directional_non_worsening
+turnover:
+  window_trading_sessions: 252
+  denominator: initial_investment_paise
+cost_model:
+  version: "educational-cost-v1"
+  transaction_cost_bps: "10"
+  slippage_bps: "5"
+  minimum_cost_paise: 0
+  note: "Illustrative assumptions only; no statutory Indian charges are represented."

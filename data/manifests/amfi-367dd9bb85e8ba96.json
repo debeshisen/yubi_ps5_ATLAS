@@ -1,0 +1,23 @@
+{
+  "coverage_end": "2026-12-05",
+  "coverage_start": "2012-02-17",
+  "dataset": "amfi",
+  "excluded_count": 399,
+  "exclusions_file": "manifests/exclusions-amfi.jsonl",
+  "file_size_bytes": 1534900,
+  "instrument_count": 14093,
+  "license_access_notes": "Official AMFI NAV download acquired 2026-12-05 for local validation; redistribution rights not assumed.",
+  "metadata": {
+    "availability": "inferred 23:59 IST on NAV date",
+    "nav_unit": "INR per scheme unit",
+    "schema": "8-field semicolon NAV text"
+  },
+  "original_filename": "NAVAll-2026-12-05.txt",
+  "processed_file": "processed/mutual_funds/history.jsonl",
+  "processed_total_records": 14093,
+  "processing_status": "imported_with_exclusions",
+  "record_count": 14093,
+  "retrieved_at": "2026-12-05T07:56:31.087598+00:00",
+  "sha256": "367dd9bb85e8ba9673e7993ecdecac3f08128d3a51a7966b3b6677ddcd1b278b",
+  "source_url": "https://www.amfiindia.com/net-asset-value/nav-download"
+}

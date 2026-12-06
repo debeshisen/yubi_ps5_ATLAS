@@ -1,0 +1,130 @@
+# Initial illustrative prototype settings; these are not regulatory limits or rates.
+simulation:
+  seed: 4205
+clients:
+  count: 60
+  initial_investment_min_paise: 50000000       # INR 500,000
+  initial_investment_max_paise: 5000000000     # INR 50,000,000
+  horizon_days: 504
+  rebalance_frequency_days: 21
+risk_profiles:
+  Conservative:
+    maximum_equity_exposure: "0.25"
+    minimum_fixed_income_exposure: "0.45"
+    maximum_asset_concentration: "0.10"
+    maximum_turnover: "0.50"
+  Moderate:
+    maximum_equity_exposure: "0.60"
+    minimum_fixed_income_exposure: "0.20"
+    maximum_asset_concentration: "0.15"
+    maximum_turnover: "0.75"
+  Aggressive:
+    maximum_equity_exposure: "0.90"
+    minimum_fixed_income_exposure: "0.05"
+    maximum_asset_concentration: "0.20"
+    maximum_turnover: "1.00"
+instruments:
+  - instrument_id: NSE_SYNTH_EQUITY_01
+    asset_class: EQUITY
+    currency: INR
+    lot_size: 1
+    liquidity_class: liquid
+    issuer: SYNTH_ISSUER_01
+    sector: diversified_equity
+    provenance: synthetic_definition
+  - instrument_id: NSE_SYNTH_EQUITY_02
+    asset_class: EQUITY
+    currency: INR
+    lot_size: 1
+    liquidity_class: liquid
+    issuer: SYNTH_ISSUER_02
+    sector: financials
+    provenance: synthetic_definition
+  - instrument_id: NSE_SYNTH_EQUITY_03
+    asset_class: EQUITY
+    currency: INR
+    lot_size: 1
+    liquidity_class: liquid
+    issuer: SYNTH_ISSUER_03
+    sector: information_technology
+    provenance: synthetic_definition
+  - instrument_id: NSE_SYNTH_EQUITY_04
+    asset_class: EQUITY
+    currency: INR
+    lot_size: 1
+    liquidity_class: liquid
+    issuer: SYNTH_ISSUER_04
+    sector: consumer_goods
+    provenance: synthetic_definition
+  - instrument_id: NSE_SYNTH_EQUITY_05
+    asset_class: EQUITY
+    currency: INR
+    lot_size: 1
+    liquidity_class: liquid
+    issuer: SYNTH_ISSUER_05
+    sector: healthcare
+    provenance: synthetic_definition
+  - instrument_id: GOI_SYNTH_GSEC_01
+    asset_class: GOVERNMENT_SECURITY
+    currency: INR
+    lot_size: 1
+    liquidity_class: liquid
+    issuer: GOVERNMENT_OF_INDIA
+    sector: sovereign
+    provenance: synthetic_definition
+  - instrument_id: TBill_SYNTH_01
+    asset_class: TREASURY_BILL
+    currency: INR
+    lot_size: 1
+    liquidity_class: liquid
+    issuer: GOVERNMENT_OF_INDIA
+    sector: sovereign
+    provenance: synthetic_definition
+  - instrument_id: GOI_SYNTH_GSEC_02
+    asset_class: GOVERNMENT_SECURITY
+    currency: INR
+    lot_size: 1
+    liquidity_class: liquid
+    issuer: GOVERNMENT_OF_INDIA
+    sector: sovereign
+    provenance: synthetic_definition
+  - instrument_id: GOI_SYNTH_GSEC_03
+    asset_class: GOVERNMENT_SECURITY
+    currency: INR
+    lot_size: 1
+    liquidity_class: liquid
+    issuer: GOVERNMENT_OF_INDIA
+    sector: sovereign
+    provenance: synthetic_definition
+  - instrument_id: GOI_SYNTH_GSEC_04
+    asset_class: GOVERNMENT_SECURITY
+    currency: INR
+    lot_size: 1
+    liquidity_class: liquid
+    issuer: GOVERNMENT_OF_INDIA
+    sector: sovereign
+    provenance: synthetic_definition
+  - instrument_id: MF_SYNTH_NIFTY_01
+    asset_class: MUTUAL_FUND
+    currency: INR
+    lot_size: 1
+    liquidity_class: liquid
+    issuer: SYNTH_INDEX_FUND
+    sector: diversified_equity
+    provenance: synthetic_definition
+  - instrument_id: REIT_SYNTH_01
+    asset_class: REIT
+    currency: INR
+    lot_size: 1
+    liquidity_class: moderate
+    issuer: SYNTH_REIT_ISSUER
+    sector: real_estate
+    provenance: synthetic_definition
+  - instrument_id: INVIT_SYNTH_01
+    asset_class: INVIT
+    currency: INR
+    lot_size: 1
+    liquidity_class: moderate
+    issuer: SYNTH_INVIT_ISSUER
+    sector: infrastructure
+    provenance: synthetic_definition

@@ -1,0 +1,24 @@
+{
+  "coverage_end": "2026-12-04",
+  "coverage_start": "2023-12-05",
+  "dataset": "nifty",
+  "excluded_count": 0,
+  "exclusions_file": null,
+  "file_size_bytes": 16877,
+  "instrument_count": 1,
+  "license_access_notes": "Nifty Indices authorized export supplied by data owner; verify use and redistribution terms.",
+  "metadata": {
+    "index_names": "NIFTY 50",
+    "return_type": "price_return",
+    "schema": "Nifty index historical CSV"
+  },
+  "original_filename": "nifty50_pr_2025_2026.csv",
+  "processed_file": "processed/benchmarks/history.jsonl",
+  "processed_sha256": "0420f0c9bfb643dea6399c603540eebab26c62915598eddd8fda0ea31e3d10d3",
+  "processed_total_records": 745,
+  "processing_status": "imported",
+  "record_count": 247,
+  "retrieved_at": "2026-12-05T08:37:15.835544+00:00",
+  "sha256": "70ae602c62ad58e7ec093b602c21744b865eabd08ac75dd4a023c2b8e7eea929",
+  "source_url": "https://www.niftyindices.com/reports/historical-data"
+}

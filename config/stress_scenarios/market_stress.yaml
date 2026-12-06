@@ -1,0 +1,52 @@
+version: 1
+# Controlled synthetic fixtures only. No historical performance inference.
+scenarios:
+  - scenario_id: crash-recovery-2026
+    scenario_type: crash_recovery
+    seed: 8042
+    start_session: 2026-12-03
+    end_session: 2026-12-04
+    instrument_ids: [NSEEQ:LOOP]
+    shock_bps: 3500
+    recovery_bps: 1200
+    description: Synthetic 35% shock followed by 12% recovery
+  - scenario_id: volatility-gap-2026
+    scenario_type: volatility_gap
+    seed: 8043
+    start_session: 2026-12-04
+    instrument_ids: [NSEEQ:LOOP]
+    gap_bps: 1800
+    volatility_bps: 900
+    description: Synthetic overnight gap and expanded intraday range
+  - scenario_id: prolonged-bear-2026
+    scenario_type: prolonged_bear
+    seed: 8044
+    start_session: 2026-12-01
+    end_session: 2026-12-07
+    shock_bps: 250
+    description: Repeated synthetic session decline
+  - scenario_id: zero-liquidity-2026
+    scenario_type: illiquidity
+    seed: 8045
+    start_session: 2026-12-04
+    instrument_ids: [NSEEQ:LOOP]
+    zero_volume: true
+    description: Synthetic zero-volume session
+  - scenario_id: missing-mark-2026
+    scenario_type: missing
+    seed: 8046
+    start_session: 2026-12-04
+    instrument_ids: [NSEEQ:LOOP]
+    description: Synthetic missing price fault
+  - scenario_id: stale-mark-2026
+    scenario_type: stale
+    seed: 8047
+    start_session: 2026-12-04
+    instrument_ids: [NSEEQ:LOOP]
+    description: Synthetic stale price fault
+  - scenario_id: halt-2026
+    scenario_type: halt
+    seed: 8048
+    start_session: 2026-12-04
+    instrument_ids: [NSEEQ:LOOP]
+    description: Synthetic halted security with no execution bar

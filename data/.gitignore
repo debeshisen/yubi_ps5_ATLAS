@@ -1,0 +1,4 @@
+raw/
+processed/
+backtest/runs/
+*.sqlite3
