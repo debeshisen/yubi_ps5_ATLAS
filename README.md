@@ -41,27 +41,29 @@ Python 3.11, SQLite, PyYAML, Streamlit and Plotly. Pytest is used for tests. The
 ## Install and run
 
 From the repository root in PowerShell:
+## Install and Run
+
+From the repository root, open PowerShell and execute the following commands:
 
 ```powershell
+# 1. Create and activate Python environment
 py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
+
+# 2. Install dependencies
 python -m pip install -r requirements.lock
-```
 
-The one-command sample evaluation is the existing seeded synthetic agent/execution/audit demonstration:
+# 3. Configure Python package path
+$env:PYTHONPATH = "src"
 
-```powershell
-$env:PYTHONPATH='src'; py -3.11 -m atlas.cli --agents-demo
-```
+# 4. Run the synthetic agent, compliance, execution and audit demonstration
+python -m atlas.cli --agents-demo
 
-It runs the proposal through configured compliance and local simulated execution, then audits the temporary ledger. It is a smoke/demo command, **not** the 50-client, 504-session challenge run. The measured command time in this environment was about 0.70 seconds; full challenge runtime is not measured.
+# 5. Generate persisted dashboard demonstration data
+python -m atlas.dashboard.seed_demo
 
-To prepare and launch the populated local dashboard:
-
-```powershell
-$env:PYTHONPATH='src'; py -3.11 -m atlas.dashboard.seed_demo
-$env:PYTHONPATH='src'; streamlit run src/atlas/dashboard/app.py --server.address 127.0.0.1 --server.port 8501
-```
+# 6. Launch the Streamlit dashboard
+python -m streamlit run src/atlas/dashboard/app.py --server.address 127.0.0.1 --server.port 8501
 
 Open `http://localhost:8501`. Demo data is persisted under `data/dashboard_demo/`; seeding refuses to overwrite an existing directory. The dashboard does not execute trades, import data or run a backtest. Details and page-by-page verification: [Dashboard guide](docs/DASHBOARD.md) and [verification report](docs/DASHBOARD_VERIFICATION.md).
 
