@@ -4,7 +4,7 @@
 **Institution / roll number:** Vellore Institute Of Technology | 23BDS1055
 
 **GitHub repository:** https://github.com/debeshisen/yubi_ps_5_Atlas/  
-**Final commit SHA:** [FINAL COMMIT SHA — complete at final release]
+**Final commit SHA:** 732c694004d960bf1b922b3f1a904aff443619d6
 
 ## 1. Problem Definition
 
