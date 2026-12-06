@@ -4,6 +4,18 @@ ATLAS is a research prototype for **Yubi Engineering Campus Challenge, Problem S
 
 ATLAS is not an investment adviser or brokerage. It has no live order-routing integration. Synthetic demonstrations are labelled as synthetic; they are not Indian-market performance.
 
+### Executive Overview
+
+![ATLAS Executive Overview](Exec.png)
+
+### Client Portfolios
+
+ATLAS provides individual client-level portfolio views, including holdings, allocation and account details.
+
+![Client Portfolio Overview](Client1.png)
+
+![Client Portfolio Details](Client2.png)
+
 ## What it does
 
 - **Six agent stages:** Client Profiling summarizes objectives and constraints; Market Intelligence reports as-of returns, volatility, regimes and data limits; Allocation proposes constrained target weights; Risk Monitoring reports available risk and concentration observations; Rebalancing derives threshold-based orders; Agent Orchestrator coordinates the workflow and records explanations and provenance. Agents are proposal-only.
