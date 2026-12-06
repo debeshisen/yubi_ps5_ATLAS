@@ -26,7 +26,11 @@ ATLAS provides individual client-level portfolio views, including holdings, allo
 
 ## Architecture and execution flow
 
-Textual flow: **mandate + run-scoped snapshot → point-in-time observations → six-stage agent orchestration → version-bound proposal → pre-trade compliance → simulated or historical adapter → integer-paise ledger → post-fill validation → independent audit and risk outputs → read-only dashboard**.
+## System Architecture
+
+The following diagram illustrates the ATLAS architecture, including agent orchestration, compliance enforcement, simulated execution, accounting, independent auditing and dashboard components.
+
+![ATLAS System Architecture](ATLAS_Architecture.png)
 
 `src/atlas/` contains the package. Main boundaries are `agents/`, `market_data/`, `compliance/`, `execution/`, `backtest/`, `risk/`, `audit/`, `stress/`, and `dashboard/`. Configured compliance limits, risk thresholds, settings and stress scenarios are in `config/`. Architecture and phase records are in `docs/`.
 
