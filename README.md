@@ -67,11 +67,6 @@ python -m streamlit run src/atlas/dashboard/app.py --server.address 127.0.0.1 --
 
 Open `http://localhost:8501`. Demo data is persisted under `data/dashboard_demo/`; seeding refuses to overwrite an existing directory. The dashboard does not execute trades, import data or run a backtest. Details and page-by-page verification: [Dashboard guide](docs/DASHBOARD.md) and [verification report](docs/DASHBOARD_VERIFICATION.md).
 
-## Tests and CLI
-
-```powershell
-python -m pytest -q
-python -m compileall -q src tests
 ```
 
 Other maintained demonstrations include `py -3.11 -m atlas.cli`, plus `--execution-demo`, `--risk-demo`, `--audit-demo`, `--audit-demo --all-clients`, and `--corrupt-ledger-demo`. Historical import/validation commands are listed by `py -3.11 -m atlas.cli --help`; they require owner-supplied data and explicit licensing notes. `pyproject.toml` also declares the `atlas` console entry point for package installation.
