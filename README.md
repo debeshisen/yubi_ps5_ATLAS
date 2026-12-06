@@ -38,9 +38,6 @@ The following diagram illustrates the ATLAS architecture, including agent orches
 
 Python 3.11, SQLite, PyYAML, Streamlit and Plotly. Pytest is used for tests. The application uses deterministic rule-based agents; no LLM or paid service is required at runtime. `requirements.lock` pins the Windows/Python 3.11 dependency set used for this submission. No Docker image is required.
 
-## Install and run
-
-From the repository root in PowerShell:
 ## Install and Run
 
 From the repository root, open PowerShell and execute the following commands:
